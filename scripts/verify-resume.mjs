@@ -28,6 +28,7 @@ const REQUIRED = [
     "Skills",
     "Education",
     "AWS Certified Cloud Practitioner",
+    "Claude Certified Architect - Professional",
 ];
 
 function has(cmd) {
