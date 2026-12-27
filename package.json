@@ -13,21 +13,21 @@
     "build:featured": "node scripts/build-featured.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
+    "@astrojs/sitemap": "^3.7.8",
     "@fontsource-variable/inter": "^5.3.0",
     "@fontsource-variable/montserrat": "^5.3.0",
     "@fontsource-variable/plus-jakarta-sans": "^5.3.0",
     "@fontsource-variable/rubik": "^5.3.0",
     "@murtuzaalisurti/back-to-top": "^3.0.4",
     "@zachleat/snow-fall": "^1.0.3",
-    "astro": "^7.4.1",
-    "autoprefixer": "^10.6.1",
+    "astro": "^7.5.3",
+    "autoprefixer": "^10.7.1",
     "cssnano": "^9.9.0",
     "dayjs": "^1.11.23",
     "googleapis": "^186.0.0",
-    "lucide-static": "^1.60.0",
+    "lucide-static": "^1.96.0",
     "nanoid": "^6.0.2",
-    "open-graph-scraper": "^6.12.0",
+    "open-graph-scraper": "^6.14.2",
     "rss-parser": "^3.13.0",
     "sass": "^1.105.2"
   },
@@ -35,11 +35,11 @@
     "node": ">=24.11.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.11",
-    "playwright-core": "^1.64.1",
-    "three": "^0.186.1",
-    "three-gpu-pathtracer": "^0.0.27",
-    "three-mesh-bvh": "^0.9.16",
+    "@astrojs/check": "^0.9.12",
+    "playwright-core": "^1.66.1",
+    "three": "^0.188.0",
+    "three-gpu-pathtracer": "^0.0.31",
+    "three-mesh-bvh": "^0.10.1",
     "typescript": "^5.9.3"
   },
   "allowScripts": {
